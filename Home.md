@@ -312,3 +312,20 @@ val actor = system.actorOf(Props(new Actor {
 **Flexibilidad:** Se pueden definir en el lugar donde se necesitan, lo que facilita la lectura y el mantenimiento del código.
 
 **Eficiencia:** Reducen la necesidad de crear clases o métodos adicionales, lo que puede simplificar el diseño del software.
+
+## Referencias
+
+- (Anonymous Functions - MATLAB)
+- (Difference Between Anonymous and Named Functions in JavaScript - GeeksforGeeks)
+- (Anonymous Function Syntax - Scala)
+- (Anonymous Functions | Scala 3 — Book | Scala Documentation)
+- (GitHub - scala-desde-cero/7-programacion-funcional)
+- (Funciones Anónimas: ¿Qué Son y Cómo se Utilizan? | Abalozz)
+- (Qué son y cómo usar funciones lambda en Python - Luis Llamas)
+
+
+
+
+
+
+[ARCHIVOS DE PRUEBA Y EVIDENCIA](https://drive.google.com/drive/folders/1o5wwzR_Jem1_54vHdKAXrSoPNapLgKAt?usp=sharing)
