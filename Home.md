@@ -106,7 +106,7 @@ object Main extends App {
 }
 
 ```
-
+![](https://github.com/Joki02/INVESTIGACION/blob/main/ARCHIVOS/scala2.PNG)
 
 **Explicación:**
 
@@ -152,7 +152,7 @@ public class Main {
 }
 
 ```
-(imagen)
+![](https://github.com/Joki02/INVESTIGACION/blob/main/ARCHIVOS/java2.PNG)
 
 **Explicación:**
 
@@ -192,7 +192,7 @@ from functools import reduce
 suma_total = reduce(lambda a, b: a + b, numeros)
 print(f"Suma total: {suma_total}") # Imprime 10
 ```
-(imagen)
+![](https://github.com/Joki02/INVESTIGACION/blob/main/ARCHIVOS/python2.PNG)
 
 **Explicación:**
 
