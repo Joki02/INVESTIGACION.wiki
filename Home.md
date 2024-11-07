@@ -272,15 +272,17 @@ object Main extends App {
   val sumaTotal = numeros.reduce((a, b) => a + b)
   println(s"Suma total: $sumaTotal")  // Imprime 10
 }
+```
 
 **Implementación en APIs**
 Las funciones anónimas se pueden utilizar en APIs para definir comportamientos personalizados sin necesidad de crear clases o métodos adicionales. Por ejemplo, en Java, puedes usar expresiones lambda para manejar eventos en una API gráfica:
 
 **Java:**
-```hola
 
+```hola
 button.addActionListener(e -> System.out.println("Botón presionado"));
 ```
+
 ***Muchos frameworks de programación funcional hacen un uso extensivo de funciones anónimas. Por ejemplo:**
 
 Scala: En el framework Akka, las funciones anónimas se utilizan para definir actores y sus comportamientos.
@@ -288,7 +290,6 @@ Scala: En el framework Akka, las funciones anónimas se utilizan para definir ac
 **Scala:**
 
 ```hola
-
 val actor = system.actorOf(Props(new Actor {
   def receive = {
     case msg: String => println(s"Mensaje recibido: $msg")
