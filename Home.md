@@ -51,7 +51,7 @@ Sintaxis de las funciones anónimas en Scala, Java y Python:
 (x: Int) => x + 1
 
 ```
-
+![](https://github.com/Joki02/INVESTIGACION/blob/main/ARCHIVOS/cap_scala_ejemplo.PNG)
 
 **Java:**
 
@@ -62,6 +62,7 @@ BiFunction<Integer, Integer, Integer> suma = (a, b) -> a + b;
 System.out.println(suma.apply(3, 4)); // Imprime 7
 
 ```
+![](https://github.com/Joki02/INVESTIGACION/blob/main/ARCHIVOS/cap_java_ejemplo.PNG)
 
 **Python:**
 
@@ -71,7 +72,7 @@ suma = lambda a, b: a + b
 print(suma(3, 4)) # Imprime 7
 
 ```
-
+![](https://github.com/Joki02/INVESTIGACION/blob/main/ARCHIVOS/cap_python_ejemplo.PNG)
 ### Explicar las principales características:
 
 **Ausencia de un nombre:**
@@ -105,7 +106,7 @@ object Main extends App {
 }
 
 ```
-(imagen)
+
 
 **Explicación:**
 
@@ -244,6 +245,7 @@ numeros = [1, 2, 3, 4]
 dobles = list(map(lambda x: x * 2, numeros))
 print(dobles)  # Imprime [2, 4, 6, 8]
 ```
+![](https://github.com/Joki02/INVESTIGACION/blob/main/ARCHIVOS/cap2_ejemplo_python.PNG)
 **Filtrado: Seleccionar elementos que cumplen una condición.**
 
 **Java:**
@@ -262,6 +264,7 @@ public class Main {
     }
 }
 ```
+![](https://github.com/Joki02/INVESTIGACION/blob/main/ARCHIVOS/cap2_ejemplo_java.PNG)
 
 **Scala:**
 
@@ -273,6 +276,7 @@ object Main extends App {
   println(s"Suma total: $sumaTotal")  // Imprime 10
 }
 ```
+![](https://github.com/Joki02/INVESTIGACION/blob/main/ARCHIVOS/cap_ejemplo2_scala.PNG)
 
 **Implementación en APIs**
 Las funciones anónimas se pueden utilizar en APIs para definir comportamientos personalizados sin necesidad de crear clases o métodos adicionales. Por ejemplo, en Java, puedes usar expresiones lambda para manejar eventos en una API gráfica:
@@ -296,6 +300,7 @@ val actor = system.actorOf(Props(new Actor {
   }
 }))
 ```
+![](https://github.com/Joki02/INVESTIGACION/blob/main/ARCHIVOS/cap_ejemplo3_scala.PNG)
 
 ## Casos de uso en proyectos reales
 
