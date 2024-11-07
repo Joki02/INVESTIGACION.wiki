@@ -315,13 +315,13 @@ val actor = system.actorOf(Props(new Actor {
 
 ## Referencias
 
-- (Anonymous Functions - MATLAB)
-- (Difference Between Anonymous and Named Functions in JavaScript - GeeksforGeeks)
-- (Anonymous Function Syntax - Scala)
-- (Anonymous Functions | Scala 3 — Book | Scala Documentation)
-- (GitHub - scala-desde-cero/7-programacion-funcional)
-- (Funciones Anónimas: ¿Qué Son y Cómo se Utilizan? | Abalozz)
-- (Qué son y cómo usar funciones lambda en Python - Luis Llamas)
+-[REFERENCIA 1](https://la.mathworks.com/help/matlab/matlab_prog/anonymous-functions.html)
+-[REFERENCIA 2](https://www.geeksforgeeks.org/difference-between-anonymous-and-named-functions-in-javascript/)
+-[REFERENCIA 3](https://scalajp.github.io/scala.github.com/es/tutorials/tour/anonymous-function-syntax.html)
+-[REFERENCIA 4](Anonymous Functions | Scala 3 — Book | Scala Documentation](https://docs.scala-lang.org/scala3/book/fun-anonymous-functions.html))
+-[REFERENCIA 5](GitHub - scala-desde-cero/7-programacion-funcional](https://github.com/scala-desde-cero/7-programacion-funcional))
+-[REFERENCIA 6](Funciones Anónimas: ¿Qué Son y Cómo se Utilizan? | Abalozz](https://abalozz.es/funciones-anonimas-que-son-y-como-se-utilizan/))
+-[REFERENCIA 7](Qué son y cómo usar funciones lambda en Python - Luis Llamas](https://www.luisllamas.es/python-funciones-lambda/)
 
 
 
