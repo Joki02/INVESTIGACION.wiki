@@ -325,16 +325,10 @@ val actor = system.actorOf(Props(new Actor {
 
 -[REFERENCIA 5](https://github.com/scala-desde-cero/7-programacion-funcional))
 
--[REFERENCIA 6](Funciones Anónimas: ¿Qué Son y Cómo se Utilizan?) 
-
 -[REFERENCIA 6](https://abalozz.es/funciones-anonimas-que-son-y-como-se-utilizan)
 
 -[REFERENCIA 7](https://www.luisllamas.es/python-funciones-lambda/)
 
-
-
-
-
-
+## ARCHIVOS
 
 [ARCHIVOS DE PRUEBA Y EVIDENCIA](https://drive.google.com/drive/folders/1o5wwzR_Jem1_54vHdKAXrSoPNapLgKAt?usp=sharing)
