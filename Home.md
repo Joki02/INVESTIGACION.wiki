@@ -12,7 +12,7 @@ En este trabajo de consulta, deberán investigar a fondo el concepto de Funcione
 
 ### Contenido del Trabajo
 
-#### 1. Definición y Concepto de Funciones Anónimas
+### 1. Definición y Concepto de Funciones Anónimas
 **Explicar qué son las funciones anónimas:**
 
 Una función anónima es una función que no se almacena en un archivo de programa, pero se asocia con una variable cuyo tipo de datos es `function_handle`. Las funciones anónimas pueden aceptar varias entradas y devuelven una salida. Solo pueden contener una instrucción ejecutable.
@@ -51,7 +51,7 @@ Sintaxis de las funciones anónimas en Scala, Java y Python:
 (x: Int) => x + 1
 
 ```
-![](https://github.com/Joki02/INVESTIGACION/blob/main/ARCHIVOS/cap_scala_ejemplo.PNG)
+
 
 **Java:**
 
@@ -62,7 +62,7 @@ BiFunction<Integer, Integer, Integer> suma = (a, b) -> a + b;
 System.out.println(suma.apply(3, 4)); // Imprime 7
 
 ```
-![](https://github.com/Joki02/INVESTIGACION/blob/main/ARCHIVOS/cap_java_ejemplo.PNG)
+
 
 **Python:**
 
@@ -72,7 +72,7 @@ suma = lambda a, b: a + b
 print(suma(3, 4)) # Imprime 7
 
 ```
-![](https://github.com/Joki02/INVESTIGACION/blob/main/ARCHIVOS/cap_python_ejemplo.PNG)
+
 ### Explicar las principales características:
 
 **Ausencia de un nombre:**
